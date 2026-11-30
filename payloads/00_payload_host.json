@@ -28,11 +28,19 @@
       "icon_key": "GTA6"
     },
     {
-      "name": "GTA 6 Leonida Menu 0.2",
-      "filename": "GTA_6_Mod_Leonida_0.2.elf",
-      "url": "https://github.com/Master-B-Studios/ps5/raw/refs/heads/main/payloads/GTA_6_Mod_Leonida_0.2.elf",
+      "name": "GTA 6 Leonida Menu 0.3 Beta 0",
+      "filename": "GTA_6_Mod_Leonida_0.3_B0.elf",
+      "url": "https://github.com/Master-B-Studios/ps5/raw/refs/heads/main/payloads/GTA_6_Mod_Leonida_0.3_B0.elf",
       "description": "Cheat-Menu - L3 + Quadrat",
-      "version": "0.2",
+      "version": "0.3 B0",
+      "icon_key": "GTA6"
+    },
+    {
+      "name": "GTA 6 Leonida Menu 0.3 Beta 1",
+      "filename": "GTA_6_Mod_Leonida_0.3_B1.elf",
+      "url": "https://github.com/Master-B-Studios/ps5/raw/refs/heads/main/payloads/GTA_6_Mod_Leonida_0.3_B1.elf",
+      "description": "Cheat-Menu - L3 + Quadrat",
+      "version": "0.3 B1",
       "icon_key": "GTA6"
     },
     {
