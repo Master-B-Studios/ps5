@@ -8,7 +8,7 @@
       "url": "https://github.com/Master-B-Studios/ps5/raw/refs/heads/main/payloads/GTA_6_BPActivator.elf",
       "description": "Aktiviert Backports für GTA 6",
       "version": "1.0",
-      "icon_key": "Disc"
+      "icon_key": "GTA6"
     },
     {
       "name": "GTA 6 BP-Restore",
@@ -16,7 +16,7 @@
       "url": "https://github.com/Master-B-Studios/ps5/raw/refs/heads/main/payloads/GTA_6_BPRestore.elf",
       "description": "Stellt die Original-File wieder her. Nur Spielbar  ab FW 12.XX",
       "version": "1.0",
-      "icon_key": "Disc"
+      "icon_key": "GTA6"
     },
     {
       "name": "GTA 6 Menu Loader",
@@ -24,7 +24,7 @@
       "url": "https://github.com/Master-B-Studios/ps5/raw/refs/heads/main/payloads/GTA_6_Mod_Leonida_0.2.elf",
       "description": "Cheat-Menu - L3 + Quadrat",
       "version": "0.2",
-      "icon_key": "Disc"
+      "icon_key": "GTA6"
     },
     {
       "name": "GTA 6 Leonida Mod Menu",
@@ -32,7 +32,7 @@
       "url": "https://github.com/Master-B-Studios/ps5/raw/refs/heads/main/payloads/GTA_6_MenuLoader.elf",
       "description": "Cheat-Menu - Rechts + R3",
       "version": "1.0",
-      "icon_key": "Disc"
+      "icon_key": "GTA6"
     },
     {
       "name": "MB Explorer",
