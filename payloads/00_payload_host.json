@@ -20,6 +20,14 @@
     },
     {
       "name": "GTA 6 Menu Loader",
+      "filename": "GTA_6_Mod_Leonida_0.2.elf",
+      "url": "https://github.com/Master-B-Studios/ps5/raw/refs/heads/main/payloads/GTA_6_Mod_Leonida_0.2.elf",
+      "description": "Cheat-Menu - L3 + Quadrat",
+      "version": "0.2",
+      "icon_key": "Disc"
+    },
+    {
+      "name": "GTA 6 Leonida Mod Menu",
       "filename": "GTA_6_MenuLoader.elf",
       "url": "https://github.com/Master-B-Studios/ps5/raw/refs/heads/main/payloads/GTA_6_MenuLoader.elf",
       "description": "Cheat-Menu - Rechts + R3",
