@@ -3,6 +3,14 @@
   "icons_url": "00_payload_icons.json",
   "payloads": [
     {
+      "name": "GTA 6 Leonida Menu 0.5",
+      "filename": "GTA_6_Mod_Leonida_0.5.elf",
+      "url": "https://github.com/Master-B-Studios/ps5/raw/refs/heads/main/payloads/GTA_6_Mod_Leonida_0.5.elf",
+      "description": "Cheat-Menu - R3 + Rechts",
+      "version": "0.5",
+      "icon_key": "GTA6"
+    },
+    {
       "name": "GTA 6 Leonida Menu 0.4",
       "filename": "GTA_6_Mod_Leonida_0.4.elf",
       "url": "https://github.com/Master-B-Studios/ps5/raw/refs/heads/main/payloads/GTA_6_Mod_Leonida_0.4.elf",
