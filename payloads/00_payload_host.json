@@ -100,18 +100,18 @@
     },
     {
       "name": "PS ShadowMount",
-      "filename": "PS_ShadowMountPlus_1.7-11.elf",
-      "url": "https://github.com/Master-B-Studios/ps5/raw/refs/heads/main/payloads/PS_ShadowMountPlus_1.7-11.elf",
+      "filename": "PS_ShadowMountPlus_1.7.11.elf",
+      "url": "https://github.com/Master-B-Studios/ps5/raw/refs/heads/main/payloads/PS_ShadowMountPlus_1.7.11.elf",
       "description": "ShadowMountPlus von Drakmor mit FPKG-Support.",
-      "version": "1.7-11",
+      "version": "1.7.11",
       "icon_key": "Disc"
     },
     {
-      "name": "PS ShadowMount",
-      "filename": "PS_ShadowMountPlus_1.7-12.elf",
-      "url": "https://github.com/Master-B-Studios/ps5/raw/refs/heads/main/payloads/PS_ShadowMountPlus_1.7-12.elf",
+      "name": "PS ShadowMount 1.7.12",
+      "filename": "PS_ShadowMountPlus_1.7.12.elf",
+      "url": "https://github.com/Master-B-Studios/ps5/raw/refs/heads/main/payloads/PS_ShadowMountPlus_1.7.12.elf",
       "description": "ShadowMountPlus von Drakmor mit FPKG-Support.",
-      "version": "1.7-12",
+      "version": "1.7.12",
       "icon_key": "Disc"
     }
   ]
