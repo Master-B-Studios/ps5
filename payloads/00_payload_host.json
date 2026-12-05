@@ -11,19 +11,11 @@
       "icon_key": "GTA6"
     },
     {
-      "name": "GTA 6 Leonida Menu 0.4",
-      "filename": "GTA_6_Mod_Leonida_0.4.elf",
-      "url": "https://github.com/Master-B-Studios/ps5/raw/refs/heads/main/payloads/GTA_6_Mod_Leonida_0.4.elf",
+      "name": "GTA 6 Leonida Menu 0.6",
+      "filename": "GTA_6_Mod_Leonida_0.6.elf",
+      "url": "https://github.com/Master-B-Studios/ps5/raw/refs/heads/main/payloads/GTA_6_Mod_Leonida_0.6.elf",
       "description": "Cheat-Menu - R3 + Rechts",
-      "version": "0.4",
-      "icon_key": "GTA6"
-    },
-    {
-      "name": "GTA 6 Leonida Menu 0.3 Beta 0",
-      "filename": "GTA_6_Mod_Leonida_0.3_B0.elf",
-      "url": "https://github.com/Master-B-Studios/ps5/raw/refs/heads/main/payloads/GTA_6_Mod_Leonida_0.3_B0.elf",
-      "description": "Cheat-Menu - L3 + Quadrat",
-      "version": "0.3 B0",
+      "version": "0.6",
       "icon_key": "GTA6"
     },
     {
@@ -49,14 +41,6 @@
       "description": "Custom-Version von itsPLK. Andere Icons und Farben.",
       "version": "1.0",
       "icon_key": "Kstuff"
-    },
-    {
-      "name": "PS Debug-NG",
-      "filename": "PS_Debug_NG_1.3.2.elf",
-      "url": "https://github.com/Master-B-Studios/ps5/raw/refs/heads/main/payloads/PS_Debug_NG_1.3.2.elf",
-      "description": "PS5 Debug-NG",
-      "version": "1.3.2",
-      "icon_key": "Debug"
     },
     {
       "name": "PS Debug-NG",
