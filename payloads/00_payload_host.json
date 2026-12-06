@@ -60,8 +60,8 @@
     },
     {
       "name": "PS Save Manager",
-      "filename": "PS_SaveManager_2.0.4.elf",
-      "url": "https://github.com/Master-B-Studios/ps5/raw/refs/heads/main/payloads/payloads/PS_SaveManager_2.0.4.elf",
+      "filename": "PS_Save_Manager_2.0.4.elf",
+      "url": "https://github.com/Master-B-Studios/ps5/raw/refs/heads/main/payloads/payloads/PS_Save_Manager_2.0.4.elf",
       "description": "SaveManager zum Decrypten und Encrypten.",
       "version": "2.0.4",
       "icon_key": "MemoryCard"
