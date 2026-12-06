@@ -27,12 +27,12 @@
       "icon_key": "NanoDNS"
     },
     {
-      "name": "MB Payload Manager",
-      "filename": "MB_PayloadManager_1.0.elf",
-      "url": "https://github.com/Master-B-Studios/ps5/raw/refs/heads/main/payloads/MB_PayloadManager_1.0.elf",
-      "description": "Custom-Version von itsPLK. Andere Icons und Farben.",
-      "version": "1.0",
-      "icon_key": "Kstuff"
+      "name": "PS Cheat Manager",
+      "filename": "PS_Cheat_Manager_0.18.1.elf",
+      "url": "https://github.com/Master-B-Studios/ps5/raw/refs/heads/main/payloads/PS_Cheat_Manager_0.18.1.elf",
+      "description": "CheatRunner von notmaj0r",
+      "version": "0.18.1",
+      "icon_key": "Controller"
     },
     {
       "name": "PS Debug-NG",
