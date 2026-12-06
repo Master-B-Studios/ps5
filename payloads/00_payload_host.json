@@ -59,12 +59,20 @@
       "icon_key": "Kstuff"
     },
     {
-      "name": "PS SaveManager",
-      "filename": "PS_SaveManager_1.7.elf",
-      "url": "https://github.com/Master-B-Studios/ps5/raw/refs/heads/main/payloads/payloads/PS_SaveManager_1.7.elf",
+      "name": "PS Save Manager",
+      "filename": "PS_SaveManager_2.0.4.elf",
+      "url": "https://github.com/Master-B-Studios/ps5/raw/refs/heads/main/payloads/payloads/PS_SaveManager_2.0.4.elf",
       "description": "SaveManager zum Decrypten und Encrypten.",
-      "version": "1.7",
+      "version": "2.0.4",
       "icon_key": "MemoryCard"
+    },
+    {
+      "name": "PS Dump Manager",
+      "filename": "PS_Dump_Manager_2.10.elf",
+      "url": "https://github.com/Master-B-Studios/ps5/raw/refs/heads/main/payloads/payloads/PS_Dump_Manager_2.10.elf",
+      "description": "App Dumper von EchoStretch.",
+      "version": "2.10",
+      "icon_key": "Disc"
     },
     {
       "name": "PS ShadowMount 1.7.12",
