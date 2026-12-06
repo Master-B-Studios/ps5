@@ -61,7 +61,7 @@
     {
       "name": "PS Save Manager",
       "filename": "PS_Save_Manager_2.0.4.elf",
-      "url": "https://github.com/Master-B-Studios/ps5/raw/refs/heads/main/payloads/payloads/PS_Save_Manager_2.0.4.elf",
+      "url": "https://github.com/Master-B-Studios/ps5/raw/refs/heads/main/payloads/PS_Save_Manager_2.0.4.elf",
       "description": "SaveManager zum Decrypten und Encrypten.",
       "version": "2.0.4",
       "icon_key": "MemoryCard"
@@ -69,7 +69,7 @@
     {
       "name": "PS Dump Manager",
       "filename": "PS_Dump_Manager_2.10.elf",
-      "url": "https://github.com/Master-B-Studios/ps5/raw/refs/heads/main/payloads/payloads/PS_Dump_Manager_2.10.elf",
+      "url": "https://github.com/Master-B-Studios/ps5/raw/refs/heads/main/payloads/PS_Dump_Manager_2.10.elf",
       "description": "App Dumper von EchoStretch.",
       "version": "2.10",
       "icon_key": "Disc"
