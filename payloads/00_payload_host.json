@@ -52,14 +52,6 @@
     },
     {
       "name": "PS Kstuff-NG",
-      "filename": "PS_Kstuff-NG_1.02.elf",
-      "url": "https://github.com/Master-B-Studios/ps5/raw/refs/heads/main/payloads/PS_Kstuff-NG_1.02.elf",
-      "description": "Kstuff von EchoStretch mit FPKG-Support.",
-      "version": "1.02",
-      "icon_key": "Kstuff"
-    },
-    {
-      "name": "PS Kstuff-NG",
       "filename": "PS_Kstuff-NG_1.04.elf",
       "url": "https://github.com/Master-B-Studios/ps5/raw/refs/heads/main/payloads/PS_Kstuff-NG_1.04.elf",
       "description": "Kstuff von EchoStretch mit FPKG-Support.",
