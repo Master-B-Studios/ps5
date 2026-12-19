@@ -19,6 +19,22 @@
       "icon_key": "GTA6"
     },
     {
+      "name": "GTA 6 Leonida Menu 0.7.1",
+      "filename": "GTA_6_Mod_Leonida_0.7.1.elf",
+      "url": "https://github.com/Master-B-Studios/ps5/raw/refs/heads/main/payloads/GTA_6_Mod_Leonida_0.7.1.elf",
+      "description": "Cheat-Menu - R3 + Rechts",
+      "version": "0.7.1",
+      "icon_key": "GTA6"
+    },
+    {
+      "name": "AniketosHEN",
+      "filename": "AniketosHEN_0.04.elf",
+      "url": "https://github.com/Master-B-Studios/ps5/raw/refs/heads/main/payloads/AniketosHEN_0.04.elf",
+      "description": "AniketosHEN",
+      "version": "0.04",
+      "icon_key": "Kstuff"
+    },
+    {
       "name": "MB Explorer",
       "filename": "MB_Explorer_1.0.elf",
       "url": "https://github.com/Master-B-Studios/ps5/raw/refs/heads/main/payloads/MB_Explorer_1.0.elf",
